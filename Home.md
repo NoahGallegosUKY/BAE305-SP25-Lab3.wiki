@@ -4,6 +4,9 @@
 Submitted: 2/17/2025
 
 # Summary
+The goal of this lab is to examine diodes and transistors, with a primary focus on bipolar junction transistors (BJTs). throughout the experiment, the BJT will function as both a switch and a current control device to regulate the current flowing through an LED. The LED's brightness can be adjusted using a potentiometer, which controls the voltage applied to the circuit.
+
+Building on knowledge from previous labs, we will construct more complex circuits incorporating transistors and diodes. This will allow us to analyze how different components influence voltage across a component and the current at various points in the circuit.
  
 
 # Materials
