@@ -181,10 +181,13 @@ Results from Step 9
 
 
 # Discussion
-1. **Q1** How does the current though the LED compare between circuits 1 and 2?
-2. **Q2** The datasheet mentions a max voltage drop (Vce) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured Vce compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region 
-3. **Q3** What is the voltage drop (Vce) across the transistor when the motor is in the **Fast** setting? How does this compare with the circuit that drove the LED?
-4. **Q4**  How much current is going through the motor in the **Fast** setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+1. **Q1** How does the current though the LED compare between circuits 1 and 2? The current ins circuit 1 should be more as it doesn't share current with a resistor, however when measured it was a tad larger. in our calculations though, circuit one had a larger current then circuit 2 due to not having to share current through a resistor. 
+
+2. **Q2** The datasheet mentions a max voltage drop (Vce) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured Vce compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region? when measuring our Voltage drop across VCE it came out to be 0.001V, which is significantly lower than the 1.2V specified. this means that our transistor is operating in  a very deep saturation region, where the voltage drop across VCE is minimal.
+
+3. **Q3** What is the voltage drop (Vce) across the transistor when the motor is in the **Fast** setting? How does this compare with the circuit that drove the LED? the motor circuit had a voltage drop of around 0.096 volts which is still relatively low inferring that its in saturation still. this could mean that the motor has a higher current demand in which the motor draws more current than that of the LED and having a higher collector current.
+
+4. **Q4**  How much current is going through the motor in the **Fast** setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? the motor draws much more current than the LED. fi the switch was barely able to support the LED circuit then it could NOT support the motor. using the transistor switch would be needed to handle a higher current due to the requirements of the motor.
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
