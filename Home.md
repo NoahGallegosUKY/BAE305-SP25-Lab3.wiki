@@ -105,6 +105,9 @@ Results from Step 2
 | LED1        | 11.53 mA            | 0.01 mA              | 
 | ----------- | ------------------- | -------------------- |
 
+![image](https://github.com/user-attachments/assets/06a368bf-725b-4062-a166-71f9eb3f814c)
+Figure 14: Calculated Currents flowing through the circuit. 
+
 Results from step 4 
 | Test Point  | Voltage (Switch on) | Voltage (Switch off) |
 | ----------- | ------------------- | -------------------- |
@@ -122,6 +125,9 @@ Results from step 4
 | R2 (Ib)     | 4.36 mA             | 0.01 mA              | 
 | ----------- | ------------------- | -------------------- |
 
+![image](https://github.com/user-attachments/assets/f939987e-df47-41ef-8a90-561e04607e32)
+Figure 15: Calculated Currents for the circuit. 
+
 Results for Step 5 (Motor)
 | Test Point  | Voltage (Slow M)    | Voltage (M1) | Voltage (M2) |Voltage(Fast)|
 | ----------- | ------------------- | ------------ | ------------ | ------------- |
@@ -138,6 +144,12 @@ Results for Step 5 (Motor)
 | R2 (Ib)     | 0.06  mA            | 0.11 mA      | 4.28 mA      | 4.31 mA       | 
 | Gain (Ic/Ib)| 35.2                | 44.8         | 17.6         | 18.3          |
 | ----------- | ------------------- | ------------ | ------------ | ------------- |
+
+![image](https://github.com/user-attachments/assets/1e67d586-900c-4e19-8cf3-9c3b693b0bd1)
+Figure 16: Calculated currents for the LED1 for the circuit 
+
+![image](https://github.com/user-attachments/assets/60180977-cf5b-451f-8800-ea4647a3e3fe)
+Figure 17: Calculated currents for the R2 of the circuit. 
 
 Results from Step 9 
 | Test Point  | Voltage (Dim LED)   | Voltage (M1) | Voltage (M2) |Voltage(Bright)|
@@ -173,6 +185,8 @@ Results from Step 9
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-The main aim of this lab was to use two different circuits (series and parallel) to verify KVL, KCL, Thevenin, Norton, and the Superposition Theorem. In addition, the aim of this lab also included successfully soldering a circuit on a protoboard. To verify these laws, we used a series and parallel circuit and measured the voltage drop and currents of each resistor, along with calculating the voltage drop and current using mathematical formulas. In addition, we removed the load resistor to create an equivalent resistance circuit with Thevenin voltage and Norton Current. The current flowing through the series circuit was found to be 1.23 mA and the main results were regarding the Thevenin voltage, Norton Current, and Equivalent Resistance. For the Thevenin voltage, we measured a value of 9.69V and calculated a value of 11.76V. For the Norton current our measured value was 2.58 mA and the calculated value was 2.53 mA. Lastly, the equivalent resistance of the circuit was measured as 3.784 kOhms and the calculated value was 4.607 kOhms. Therefore, user error was the most likely contribution to the Thevenin voltage and equivalent resistance values being so different between the measured and calculated values. 
+The main aim of this lab was to learn about diodes and transistors and how they work in circuits when a switch is added with them. In addition, one of the important parts of this lab involves the bipolar junction transistor which is the most common semiconductor used in the world today. We built multiple circuits using the transistors as switches, with the addition of LED's, potentiometers, and motors. We then were able to calculate the voltage when the switch was on and off for different test points and also different components. Also, we were able to compare the calculated current with the actual current measured in the circuit. In all of the circuits, we gathered that the current through the LED1 while the switch was turned on was larger than the current flowing through the R2. Also, the current flowing through the motor was much larger than the current flowing through the resistor. Also, we learned when the switches were off the current flowing through the circuit was pretty much non-existent. 
 
-As for feedback on the lab, this lab was a very good lab that taught us how to solder a breadboard and solder components, and also taught us how to create equivalent circuits using the Thevenin theorem. 
+This lab does a very good job of showing us a type of component that we will most likely come across in our future career in the bipolar junction transistor, and also allows us to measure different voltage and current values across all components of a circuit. Overall, this is a very good lab that encompasses many different things. 
+
+
