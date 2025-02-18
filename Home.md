@@ -35,7 +35,36 @@ Step 3: Measure the current of the circuit. This can be done by interrupting the
 ![image](https://github.com/user-attachments/assets/d4493036-33c2-4311-b6b6-83ce4565f073)
 Figure 4: A picture showing how to measure the current through the circuit.
 
-Step 4: Build the circuit that is shown in the schematic below. After that, measure the voltages at each test point (Test point is the T then number on the schematic) and the voltages of the components with the switch on and off.  
+Step 4: Build the circuit that is shown in the schematic below. After that, measure the voltages at each test point (Test point is the T then number on the schematic) and the voltages of the components with the switch on and off. Connect the point T7 to the 5VDC output and T1 to the main output. A picture shows this
+
+![image](https://github.com/user-attachments/assets/f928517a-b658-4966-9294-5139bc10ba7b)
+Figure 5: Schematic of the LED driven by a transistor with a fixed current that is being built in step 4. 
+
+![image](https://github.com/user-attachments/assets/1131c52c-fcb8-4cb5-9d8f-4b89f2c077a8)
+Figure 6: The physically built circuit from figure 5. 
+
+Step 5: Measure both the voltages and the currents in the circuit. You can do this by referring to steps 2 and 3. Two pictures below show the current being measured and the voltage. 
+
+![image](https://github.com/user-attachments/assets/db87c9d9-e899-4107-a121-cdf9877ef85b)
+Figure 7: How to measure the voltage for one of the components in the circuit. 
+
+![image](https://github.com/user-attachments/assets/9bc85179-0222-4ad7-acb9-b7e7e55f55ef)
+Figure 8: Showing how to measure the current. Interrupt the circuit and measure the current. 
+
+Step 6: Build the circuit that is shown in the schematic below. A picture below also shows the physical build. 
+
+![image](https://github.com/user-attachments/assets/c5ad4077-8c7f-43b3-863e-e28f5217f198)
+Figure 8: Schematic of the circuit built in step 6. 
+
+![image](https://github.com/user-attachments/assets/acb367c5-1077-4cc6-9c75-37d7480b68ab)
+Figure 9: Physical build of the circuit in step 6. 
+
+Step 7: Measure the voltages through the test points and the circuit components. Refer to step 2 to know how to connect the DMM. A picture below shows how to read the current. 
+
+![image](https://github.com/user-attachments/assets/f37ebeed-6b1f-4d22-b136-42d1fd095cf3)
+Figure 10: Shows how to read the voltage across the test points and components in the circuit. 
+
+
 
 # Test Equipment
 1. Fluke 87 V DMM
