@@ -11,7 +11,7 @@ Building on knowledge from previous labs, we will construct more complex circuit
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
-8 Resistors (R1 = 1 kOhm, R2 = 2.2 kOhm, R3 = 5.1 kOhm, Part 2: R1 = 4.7 kOhm, R2 = 6.8 kOhm, R3 = 15 kOhm, R4 = 220 kOhm, R5 = RL = 2.2kOhm), Solder Protoboard, Soldering Station, small piece of solder, wires 
+Resistors: 2.2 Ohm, 270 Ohm, 1k Ohm, An LED, Sliding Switch, Electric motor, NTE 125 Diode, 1k Ohm trimmer potentiometer, TIP31C transistor
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -187,7 +187,7 @@ Results from Step 9
 
 3. **Q3** What is the voltage drop (Vce) across the transistor when the motor is in the **Fast** setting? How does this compare with the circuit that drove the LED? the motor circuit had a voltage drop of around 0.096 volts which is still relatively low inferring that its in saturation still. this could mean that the motor has a higher current demand in which the motor draws more current than that of the LED and having a higher collector current.
 
-4. **Q4**  How much current is going through the motor in the **Fast** setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? the motor draws much more current than the LED. fi the switch was barely able to support the LED circuit then it could NOT support the motor. using the transistor switch would be needed to handle a higher current due to the requirements of the motor.
+4. **Q4**  How much current is going through the motor in the **Fast** setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? the motor draws much more current than the LED. If the switch was barely able to support the LED circuit then it could NOT support the motor. using the transistor switch would be needed to handle a higher current due to the requirements of the motor.
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
