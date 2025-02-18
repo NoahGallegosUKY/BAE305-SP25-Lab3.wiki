@@ -54,15 +54,25 @@ Figure 8: Showing how to measure the current. Interrupt the circuit and measure 
 Step 6: Build the circuit that is shown in the schematic below. A picture below also shows the physical build. 
 
 ![image](https://github.com/user-attachments/assets/c5ad4077-8c7f-43b3-863e-e28f5217f198)
-Figure 8: Schematic of the circuit built in step 6. 
+Figure 9: Schematic of the circuit built in step 6. 
 
 ![image](https://github.com/user-attachments/assets/acb367c5-1077-4cc6-9c75-37d7480b68ab)
-Figure 9: Physical build of the circuit in step 6. 
+Figure 10: Physical build of the circuit in step 6. 
 
 Step 7: Measure the voltages through the test points and the circuit components. Refer to step 2 to know how to connect the DMM. A picture below shows how to read the current. 
 
 ![image](https://github.com/user-attachments/assets/f37ebeed-6b1f-4d22-b136-42d1fd095cf3)
-Figure 10: Shows how to read the voltage across the test points and components in the circuit. 
+Figure 11: Shows how to read the voltage across the test points and components in the circuit. 
+
+Step 8: Make sure when reading the voltages to take the voltage readings at 4 different voltage points. The first point, is when the LED is dim and is barely on. Then, choose two midpoints that are in between the dimmest and brightest setting. The brightness of the LED can be changed by using the potentiometer and changing the value of the brightness. Figure 11 shows how to read the voltages. Also, measure the current by interrupting the circuit at the point that you want to find the current value. Lastly, take the values for when the LED is at its brightest. 
+
+Step 9: Build the circuit that is shown in the schematic below. Measure the voltages at each test point and the different components. First, run the motor at the slowest possible level that it is moving and take the readings. Then find the fastest speed of the motor, this can be found by twisting the dial in the potentiometer. Take the readings. Then, pick two midpoints and take readings at those values. 
+
+![image](https://github.com/user-attachments/assets/5bfaeb75-ef8c-4214-bc89-4d686612763d)
+Figure 12: Schematic for motor circuit
+
+![image](https://github.com/user-attachments/assets/2c0348b0-1333-48c4-b8fa-246871b5efb8)
+Figure 13: Shows the physical build and how to read the voltage of the motor circuit. 
 
 
 
@@ -73,57 +83,89 @@ Figure 10: Shows how to read the voltage across the test points and components i
 
 
 # Test Results
-Results for Part 1-Series Circuit, Step 5 from Assembly Procedures 
+Results for Step 1 
 
-| Resistor | Voltage Drop | Current |
-| -------- | ------------ | ------- |
-| 1000     | 1.203 V      | ------- |
-| 2200     | 2.665 V      | ------- |
-| 5100     | 6.135 V      | ------- |
-| -------- | ------------ | 1.23 mA |
+| Resistor (Ohms) | Measured (Ohms)    | 
+| ----------------| -------------------| 
+| 270             | 268.4              | 
+| 1000            | 985                | 
+| 2.2             | 2.3                | 
+| --------        | ------------       | 
 
-Results from Part 2-Parallel Circuit 
-| Current  | Measured Value | 
-| -------- | ------------   | 
-| I1       | 1.82 mA        | 
-| I2/3     | 0.18 mA        | 
-| I4       | 0.03 mA        | 
-| I5/L     | 1.40 mA.       |
-| -------- | ------------   | 
+Results from Step 2 
+| Test Point  | Voltage (Switch on) | Voltage (Switch off) |
+| --------    | ------------------- | -------------------  |
+| T2          | 1.859 V             | 4.999 V              |
+| T3          | 0.001 V             | 3.708 V              |
+| Component   | Voltage Across (on) | Voltage across (off) |
+| R1          | 3.121 V             | 0.000 V              |
+| LED1        | 1.859 V             | 0.200 V              |
+| S1          | 1.859 V             | 0.000 V              |
+|             | Current through (on)| Current through(off) |
+| LED1        | 11.53 mA            | 0.01 mA              | 
+| ----------- | ------------------- | -------------------- |
 
-The currents are labeled on this figure accordingly: 
+Results from step 4 
+| Test Point  | Voltage (Switch on) | Voltage (Switch off) |
+| ----------- | ------------------- | -------------------- |
+| T2          | 2.081 V             | 4.987 V              | 
+| T3(Vce)     | 0.080 V             | 3.695 V              | 
+| T5 (Vbe)    | 0.788 V             | 0.057 V              | 
+| T6          | 4.980 V             | 0.022 V              | 
+| Component   | Voltage Across (on) | Voltage across (off) | 
+| R1          | 2.920 V             | 0.000 V              | 
+|LED1         | 1.858 V             | 0.180 V              | 
+| R2          | 4.290 V             | 0.000 V              | 
+| S1          | 0.000 V             | 0.000 V              |
+|             | Current through (on)| Current through(off) |
+| LED1 (Ic)   | 15.8 mA             | 0.01 mA              | 
+| R2 (Ib)     | 4.36 mA             | 0.01 mA              | 
+| ----------- | ------------------- | -------------------- |
 
-<img width="408" alt="image" src="https://github.com/user-attachments/assets/f5fed524-915d-4892-bbd1-c68ee664c991" />
+Results for Step 5 (Motor)
+| Test Point  | Voltage (Slow M)    | Voltage (M1) | Voltage (M2) |Voltage(Fast)|
+| ----------- | ------------------- | ------------ | ------------ | ------------- |
+| T2          | 4.822 V             | 4.820 V      | 4.809 V      | 4.800 V       |
+| T3 (Vce)    | 2.977 V             | 1.088 V      | 1.003 V      | 0.096 V       | 
+| T5 (Vbe)    | 0.658 V             | 0.677 V      | 0.687 V      | 0.717 V       | 
+| T6          | 1.145 V             | 1.201 V      | 4.677 V      | 4.970 V       | 
+| Component   |Voltage across(slow) | V across (M1)| V across (M2)| V across(fast)|
+| R1          | 0.157 V             | 0.160 V      | 0.173 V      | 0.175 V       | 
+| M1          | 0.356 V             | 0.401 V      | 4.550 V      | 4.691 V       |
+| R2          | 0.494 V             | 0.540 V      | 4.220 V      | 4.256 V       | 
+|             | Current through(Dim)|Current (M1)  | Current (M2) | Current (Bri) | 
+| M1 (Ic)     | 2.111 mA            | 4.93 mA      | 75.4 mA      | 78.9 mA       | 
+| R2 (Ib)     | 0.06  mA            | 0.11 mA      | 4.28 mA      | 4.31 mA       | 
+| Gain (Ic/Ib)| 35.2                | 44.8         | 17.6         | 18.3          |
+| ----------- | ------------------- | ------------ | ------------ | ------------- |
+
+Results from Step 9 
+| Test Point  | Voltage (Dim LED)   | Voltage (M1) | Voltage (M2) |Voltage(Bright)|
+| ----------- | ------------------- | ------------ | ------------ | ------------- |
+| T2          | 4.653 V             | 3.315 V      | 2.325 V      | 1.877 V       |
+| T3 (Vce)    | 2.967 V             | 1.541 V      | 0.487 V      | 0.023 V       | 
+| T3 (Vbe)    | 0.571 V             | 0.609 V      | 0.622 V      | 0.679 V       | 
+| T6          | 0.584 V             | 0.665 V      | 0.708 V      | 3.421 V       | 
+| Component   | Voltage across(Dim) | V across (M1)| V across (M2)| V across (Bri)|
+| R1          | 0.351 V             | 1.690 V      | 2.664 V      | 3.113 V       | 
+| LED1        | 1.675 V             | 1.784 V      | 1.834 V      | 1.854 V       |
+| R2          | 0.014 V             | 0.056 V      | 0.086 V      | 2.740 V       | 
+|             | Current through(Dim)|Current (M1)  | Current (M2) | Current (Bri) | 
+| LED1 (Ic)   | 1.31 mA             | 6.30 mA      | 9.95 mA      | 11.54 mA      | 
+| R2 (Ib)     | 13.3 microA         | 0.05 mA      | 0.07 mA      | 2.77 mA       | 
+| Gain (Ic/Ib)| 98. 5               | 126          | 142.1        | 4.17          |
+| ----------- | ------------------- | ------------ | ------------ | ------------- |
+
+ 
 
 
-Figure 8: Parallel circuit with the currents labeled. 
-
-Results from Part 2-Parallel Circuit
-| Voltage  | Measured Value | Calculated Voltages |
-| -------- | ------------   | ------------------- |
-| V1       | 8.45 V         | 8.534 V             |
-| V2       | 3.536 V        | 3.74 V              |
-| V3       | 3.538 V        | 3.68 V              |
-| V4       | 3.537 V        | 3.08 V              |
-| -------- | ------------   | ------------------- |
-
-Results for the Power 
-| Circuit Element | Calculated Power |
-| --------------- | ---------------- |
-| Source          | 2.203 mW         |
-| R1              | 1.37 mW          |
-| R2/3            | 0.517 mW         |
-| R4              | 0.0633 mW        |
-| R5              | 4.932 mW         |
 
 
-Results from Part 2-Parallel Circuit
-| -------- | Measured Value | Calculated |
-| -------- | ------------   | -----------|
-| VTH      | 9.69 V         | 11.76V     |
-| IN       | 2.58 mA        | 2.53 mA    |
-| RTH/RN   | 3.784 kOhms    | 4.607 kOhms|
-| -------- | ------------   | ---------- |
+
+
+
+
+  
 
 
 # Discussion
