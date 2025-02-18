@@ -17,102 +17,31 @@ List materials used in the lab (not the testing equipment, but that used to buil
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
-Step 1: The first step of this lab included using the Fluke DMM to record the resistor values to see how accurate the DMM was. 
+Step 1: Measure the resistors and record the measured resistance of each resistor by using the DMM. To complete the reading, set the black and red leads in the "COM" port (black lead) and the "VOhm" port (red lead). Then, set the DMM dial to the Ohms setting and touch the leads to the ends of the resistor, reading the value of resistance. 
 
-Step 2: The second step was to build the first circuit that will be shown below, using the soldering kit. The steps to solder a breadboard in depth will be located in the test procedures. The soldering station needs to be set to 700 degrees Celsius to heat up. 
+Step 2: The second step is to build the circuit shown below and measure the voltages at each test point. The way to read the voltages is to connect the DMM in parallel to the component you are measuring. You will need to have the leads plugged into the same ports as in step 1 and change the DMM dial to the DC voltage setting. Then connect each lead to one end of the component to read the voltage. Measure the components and the T numbers from the schematic with the switch on and off. A picture below shows how the figure should look and how the voltages are measured. 
 
-<img width="206" alt="image" src="https://github.com/user-attachments/assets/b9f2a4c4-0a2a-4399-9a07-2c9809e1864d" /> 
+![image](https://github.com/user-attachments/assets/83cb64d8-a124-4562-af83-767cd964fd50)
+Figure 1: A schematic of the circuit that needs to be built in step 2
 
-Figure 1: An image showing the schematic for the first circuit to be soldered. 
+![image](https://github.com/user-attachments/assets/e3b1e95c-90e0-4ca6-8e6c-2dfa4e40f325)
+Figure 2: An image of the circuit built on the breadboard
 
-Step 3: Tin the soldering iron by first placing the soldering iron on the dry brass wool, then use the solder and touch the tip of the soldering iron to the solder to apply a small bead of solder to the tip. 
+![image](https://github.com/user-attachments/assets/d566a67a-ad3f-476d-82bd-4de8e11b915d)
+Figure 3: Shows how to measure the voltage of one of the components, in this case, the LED voltage is being measured. Make sure that the voltages measured at each point are measured with respect to ground (T4 in the schematic). 
 
-Step 4: Build the circuit in the protoboard and flip the protoboard upside down to prepare to solder. Then, using the solder and soldering iron, place the solder  in connection with the component you want to solder and move the tip to the solder, this will create a cone-shaped bead that will adhere to the component and protoboard, successfully soldering the component to the board. At the end, make sure to solder one end of the two wires to the terminals of R1 and R3 in order to connect the power supply. 
+Step 3: Measure the current of the circuit. This can be done by interrupting the circuit and taking the reading. Make sure the red lead is plugged into the mA, microA port and the black lead is plugged into the COM port. Also, set the DMM dial to the Amps setting. 
 
-<img width="606" alt="image" src="https://github.com/user-attachments/assets/1d15cbda-3753-49db-82ed-a16ed4079559" />
+![image](https://github.com/user-attachments/assets/d4493036-33c2-4311-b6b6-83ce4565f073)
+Figure 4: A picture showing how to measure the current through the circuit.
 
-Figure 2: The successful soldered breadboard with the cone-shaped beads of solder.
-
-<img width="611" alt="image" src="https://github.com/user-attachments/assets/939eaff2-fe27-4b02-8974-18bf1727a5b9" />
-
-Figure 3: The front side of the circuit that is successfully soldered. 
-
-Step 5: The fourth step involves measuring the values of the soldered breadboard components. First, set the DC Power Supply to 10VDC and connect it to the circuit. You will do this by connecting the ground and power leads to the wires that are unconnected. 
-
-<img width="606" alt="image" src="https://github.com/user-attachments/assets/65d07681-6903-41f0-8aa0-917f5d872ed9" />
-
-Figure 4: This image shows how to connect the DMM and DC power supply to the soldered breadboard to read the values. **Note, the DMM in the photo is turned off, but to measure the voltage drop you would move the DMM dial to the V with the straight line above it and click the yellow button to switch to DC reading. 
-
-Step 6: Take the voltage drop readings across each resistor by connecting the DMM in parallel with the circuit component you are measuring. Reference Figure 4 if you would like to see how this can be done. 
-
-Step 7: The next step of the lab is to measure the current that is flowing through the circuit. This can be done by interrupting the circuit and placing the DMM in series with the circuit. You must connect the DMM leads to the COM (black lead) and mA, microA setting for the red lead. Make sure to turn off the DMM before doing this so you do not burn up the DMM.  
-
-Part 2-Parallel Circuit
-
-Step 8: The first step of the parallel circuit section is to measure the resistor values using the DMM in order to make sure the resistors are close to the expected value. Refer to step 1 in the test procedure section to know how to do this. 
-
-Step 9: Next, using the breadboard, build the circuit that is in the image below. Make sure to connect the resistors correctly and also the power supply and ground. 
-
-<img width="427" alt="image" src="https://github.com/user-attachments/assets/c24f2c05-23c1-4062-8ab1-881a349d6a9e" />
-
-Figure 5: Circuit that needs to be built on the breadboard
-
-Step 10: Use the DMM to verify that the DC Power Supply System is within 0.1V of the stated voltage on the Power Supply. You can do this by connect the leads of the Power supply to the DMM (red to red and black to black) and setting the dial to DC voltage (V with the straight line then press the yellow button). Make sure the leads on the DMM are connected to the black COM port and the VOhms port. 
-
-Step 11: Step 9 involves measuring the current through each of the resistors in the circuit. This can be done by interrupting the circuit at the component you want to measure and connecting the DMM to the circuit. A picture below shows the DMM and the interruption of the circuit. 
-
-<img width="610" alt="image" src="https://github.com/user-attachments/assets/94e606d4-0ce7-4ae4-9ac2-9dd641ac7396" />
-
-Figure 6: Shows how to interrupt the circuit to read the current at the different resistors. 
-
-Part 2.2-KVL
-
-Step 12: Step 10 involves measuring the voltages across all of the resistors in the parallel circuit in figure 5. In order to do this, you must connect the DMM in parallel with the circuit to read the voltage drop for each resistor. This can be done by connecting one end of the DMM to one leg of the resistor and the other end of the DMM to the other leg of the resistor. Make sure the DMM is connected to the COM and VOhm port and the dial is selected to the V with the straight line and the is set to read DC (clicking yellow button). 
-
-Step 13: Calculate the expected voltage drop for each resistor using Ohm's law and the currents recorded in the table. The formula for Ohm's Law is V = I*R where V is the voltage drop in volts, I is the current in amps, and R is the resistance in Ohms. 
-
-Part 2.3 - Thevenin and Norton 
-Step 14: This step relates to Thevenin's theorem which allows us to simplify the circuit but still have it be equivalent. For this step, you will remove R5 (refer to figure 5). A picture of the new circuit is below. 
-
-<img width="337" alt="image" src="https://github.com/user-attachments/assets/4ff7a09b-a751-4545-ae88-03afefe41fe5" />
-
-Figure 7: Image of the Thevenin circuit. 
-
-Step 15: Measure the voltage across R4, by placing the DMM in parallel with the resistor. Therefore, connect one end of the DMM to the leg of the resistor and the other end of the DMM to the other leg of the resistor. This value is the same as the VTH. 
-
-Step 16: Using the DMM in current mode, connect it to the terminals of R4 to short circuit the load terminals, and measure the Norton Current (IN). 
-
-Step 17: Remove the Power Supply Leads from the circuit and replace them with one wire joining the disconnected end of R1 with the disconnected ends of R3 or R4. Then, measure the equivalent resistance for the whole circuit using the DMM. 
+Step 4: Build the circuit that is shown in the schematic below. After that, measure the voltages at each test point (Test point is the T then number on the schematic) and the voltages of the components with the switch on and off.  
 
 # Test Equipment
 1. Fluke 87 V DMM
 2. Power Supply
 
-# Test Procedures
 
-Step 1: Make sure to measure the resistor values by setting the leads into the black "COM" and red "Ohms" ports and then setting the dial to measure Ohms. Then touch each lead to the leg of the resistor to gather the values. 
-
-Step 2: How to Solder: First, clean the surfaces to be joined, then apply some of the solder to the tip of the soldering iron. Next, place the piece of solder up against the joint that is going to be formed, then slowly lower the soldering iron onto the joint and piece of solder, allowing a bead to form before removing the soldering iron. Lastly, a cone-shaped bead should form for a successful solder. 
-
-Steps 3-6: Can be done from steps explained in assembly procedure
-
-Step 7: The next step of the lab is to measure the current that is flowing through the circuit. This can be done by interrupting the circuit and placing the DMM in series with the circuit. You must connect the DMM leads to the COM (black lead) and mA, microA setting for the red lead. Make sure to turn off the DMM before doing this so you do not burn up the DMM.  
-
-Steps 8-9: Can be done from steps explained in assembly procedure
-
-Step 10: Use the DMM to verify that the DC Power Supply System is within 0.1V of the stated voltage on the Power Supply. You can do this by connect the leads of the Power supply to the DMM (red to red and black to black) and setting the dial to DC voltage (V with the straight line then press the yellow button). Make sure the leads on the DMM are connected to the black COM port and the VOhms port. 
-
-Step 11: Step 9 involves measuring the current through each of the resistors in the circuit. This can be done by interrupting the circuit at the component you want to measure and connecting the DMM to the circuit. 
-
-Step 12: Step 10 involves measuring the voltages across all of the resistors in the parallel circuit in figure 5. In order to do this, you must connect the DMM in parallel with the circuit to read the voltage drop for each resistor. This can be done by connecting one end of the DMM to one leg of the resistor and the other end of the DMM to the other leg of the resistor. Make sure the DMM is connected to the COM and VOhm port and the dial is selected to the V with the straight line and the is set to read DC (clicking yellow button). 
-
-Step 13-14: Can be done from steps explained in assembly procedure
-
-Step 15: Measure the voltage across R4, by placing the DMM in parallel with the resistor. Therefore, connect one end of the DMM to the leg of the resistor and the other end of the DMM to the other leg of the resistor. This value is the same as the VTH. 
-
-Step 16: Using the DMM in current mode, connect it to the terminals of R4 to short circuit the load terminals, and measure the Norton Current (IN). You can do this by interrupting the circuit and connecting the DMM in series and taking the reading with the dial on the mA setting and the red lead plugged into the mA/microA port and black lead plugged into COM port. 
-
-Step 17: Remove the Power Supply Leads from the circuit and replace them with one wire joining the disconnected end of R1 with the disconnected ends of R3 or R4. Then, measure the equivalent resistance for the whole circuit using the DMM. This can be done by measuring across the whole circuit. 
 
 # Test Results
 Results for Part 1-Series Circuit, Step 5 from Assembly Procedures 
